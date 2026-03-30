@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Air Race Vienna",
+    "description": "Exciting air race over Vienna city.",
+    "address": "Stephansplatz, Vienna",
+    "country": "Austria",
+    "coordinates": { "lat": 48.2082, "lng": 16.3738 },
+    "category": "A"
+  },
+  {
+    "id": 2,
+    "title": "Air Race Tokyo",
+    "description": "Thrilling race over Tokyo skyline.",
+    "address": "Shibuya Crossing, Tokyo",
+    "country": "Japan",
+    "coordinates": { "lat": 35.6595, "lng": 139.7005 },
+    "category": "B"
+  },
+  {
+    "id": 3,
+    "title": "Air Race Sydney",
+    "description": "High-speed aerial race near Sydney Opera House.",
+    "address": "Sydney Opera House, Sydney",
+    "country": "Australia",
+    "coordinates": { "lat": -33.8568, "lng": 151.2153 },
+    "category": "A"
+  },
+  {
+    "id": 4,
+    "title": "Air Race Rio",
+    "description": "Thrilling race over Rio de Janeiro.",
+    "address": "Copacabana Beach, Rio de Janeiro",
+    "country": "Brazil",
+    "coordinates": { "lat": -22.9711, "lng": -43.1822 },
+    "category": "B"
+  },
+  {
+    "id": 5,
+    "title": "Air Race Dubai",
+    "description": "High-speed aerial race in Dubai Marina.",
+    "address": "Dubai Marina, Dubai",
+    "country": "UAE",
+    "coordinates": { "lat": 25.1972, "lng": 55.2744 },
+    "category": "A"
+  },
+  {
+    "id": 6,
+    "title": "Air Race New York",
+    "description": "Exciting race over Manhattan.",
+    "address": "Central Park, New York",
+    "country": "USA",
+    "coordinates": { "lat": 40.785091, "lng": -73.968285 },
+    "category": "B"
+  },
+  {
+    "id": 7,
+    "title": "Air Race Paris",
+    "description": "A spectacular race over Paris landmarks.",
+    "address": "Eiffel Tower, Paris",
+    "country": "France",
+    "coordinates": { "lat": 48.8584, "lng": 2.2945 },
+    "category": "A"
+  },
+  {
+    "id": 8,
+    "title": "Air Race London",
+    "description": "Race across London city.",
+    "address": "Tower Bridge, London",
+    "country": "UK",
+    "coordinates": { "lat": 51.5055, "lng": -0.0754 },
+    "category": "B"
+  }
+]
